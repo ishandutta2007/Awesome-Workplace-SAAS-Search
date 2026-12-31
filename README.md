@@ -1,6 +1,6 @@
 # Awesome-Workplace-SAAS-Search
 
-# Top Workplace & SaaS Search Ecosystem
+## Top Workplace & SaaS Search Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Enterprise Search, Permission-Aware Retrieval & Self-Hosted Knowledge Platforms*  
