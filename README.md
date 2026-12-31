@@ -54,49 +54,49 @@ The global enterprise and workplace search market is estimated at **$7.0B–$7.8
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[RAGFlow](https://github.com/infiniflow/ragflow)** [![GitHub stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=social&color=white)](https://github.com/infiniflow/ragflow/stargazers)  
+- **[RAGFlow](https://github.com/infiniflow/ragflow)** [![GitHub_Stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=social&color=white)](https://github.com/infiniflow/ragflow/stargazers)  
   **Open-source RAG engine based on deep document understanding**—fine-grained workplace search and grounding [citation:2]. **Best for**: teams wanting RAG with deep document understanding—not a full enterprise connector platform.
 
-- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub_Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
   **Lightning-fast, developer-friendly open-source search engine**—offers typo-tolerant full-text search, hybrid vector search, and faceted filtering out of the box. **Best for**: teams wanting a fast, self-hosted alternative to Algolia for internal portals and application search.
 
-- **[Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+- **[Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx)** [![GitHub_Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   **The closest open-source Glean alternative**—self-hosted AI enterprise search with **40+ pre-built connectors** (Salesforce, GitHub, Google Drive, Confluence, Slack, Notion), permission-aware retrieval, AI chat with citations, agents, and deep research [citation:2][citation:3]. **Licensing nuance**: MIT Expat at the core, but every `ee` directory carries the Onyx Enterprise License—the open-source core stops where enterprise features start [citation:3]. **Pricing**: free community edition (self-hosted); managed cloud starts at **$20/user/month** on annual plan [citation:3]. **Best for**: teams with engineering capacity wanting open-source control and the option to self-host for free—accepting that you operate the infrastructure yourself [citation:3].
 
-- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub_Stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
   **Open-source, typo-tolerant search engine**—built in C++ for sub-50ms instant search, semantic/vector search, and conversational RAG. **Best for**: teams wanting a low-latency, self-hosted search backend with built-in vector capabilities.
 
-- **[DocsGPT](https://github.com/arc53/DocsGPT)** [![GitHub stars](https://img.shields.io/github/stars/arc53/DocsGPT?style=social&color=white)](https://github.com/arc53/DocsGPT/stargazers)  
+- **[DocsGPT](https://github.com/arc53/DocsGPT)** [![GitHub_Stars](https://img.shields.io/github/stars/arc53/DocsGPT?style=social&color=white)](https://github.com/arc53/DocsGPT/stargazers)  
   **Open-source AI platform for private RAG pipelines and document search**—connects internal documents and cloud storage to custom LLM search interfaces [citation:14]. **Best for**: teams wanting RAG over documents—not full workplace connector breadth.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   **Community-driven, Apache-2.0 search and analytics suite**—forked from Elasticsearch 7.10.2 under the Linux Foundation [citation:7][citation:13]. **Capabilities**: keyword, vector, and hybrid search; distributed indexing; OpenSearch Dashboards [citation:1][citation:13]. **Licensing advantage**: Apache 2.0—unrestricted for all uses, unlike Elasticsearch's SSPL [citation:13]. **Performance trade-off**: Elasticsearch benchmarks 40–140% faster for text search and 2–12× faster for vector search [citation:13]. **Best for**: teams wanting a permissively licensed search backbone with no licensing friction—accepting slower feature cadence than Elasticsearch [citation:13].
 
-- **[Vespa](https://github.com/vespa-engine/vespa)** [![GitHub stars](https://img.shields.io/github/stars/vespa-engine/vespa?style=social&color=white)](https://github.com/vespa-engine/vespa/stargazers)  
+- **[Vespa](https://github.com/vespa-engine/vespa)** [![GitHub_Stars](https://img.shields.io/github/stars/vespa-engine/vespa?style=social&color=white)](https://github.com/vespa-engine/vespa/stargazers)  
   **Low-latency, high-throughput big data serving engine**—vector search, lexical search, and real-time AI retrieval at enterprise scale [citation:2]. **Performance**: recommended for maximum search relevance [citation:1]. **Best for**: teams needing the highest search relevance at scale—accepting operational complexity.
 
-- **[PipesHub](https://github.com/pipeshub-ai/pipeshub-ai)** [![GitHub stars](https://img.shields.io/github/stars/pipeshub-ai/pipeshub-ai?style=social&color=white)](https://github.com/pipeshub-ai/pipeshub-ai/stargazers)  
+- **[PipesHub](https://github.com/pipeshub-ai/pipeshub-ai)** [![GitHub_Stars](https://img.shields.io/github/stars/pipeshub-ai/pipeshub-ai?style=social&color=white)](https://github.com/pipeshub-ai/pipeshub-ai/stargazers)  
   **Fully extensible and explainable workplace AI platform**—enterprise search with cited answers across workplace apps [citation:8][citation:9]. **Independent result**: ranked **first of 43 systems** on EnterpriseRAG-Bench with a score of **93.24** as of November 2026 [citation:9]. **Features**: knowledge graph backbone, source-level permissions, real-time or scheduled indexing, bring-your-own models, on-prem or cloud deployment [citation:8]. **Best for**: teams wanting an explainable, benchmark-leading workplace search platform with knowledge graph support.
 
-- **[SWIRL Community](https://github.com/swirlai/swirl-search)** [![GitHub stars](https://img.shields.io/github/stars/swirlai/swirl-search?style=social&color=white)](https://github.com/swirlai/swirl-search/stargazers)  
+- **[SWIRL Community](https://github.com/swirlai/swirl-search)** [![GitHub_Stars](https://img.shields.io/github/stars/swirlai/swirl-search?style=social&color=white)](https://github.com/swirlai/swirl-search/stargazers)  
   **Federated AI search and RAG without moving your data**—queries 100+ sources live using native user permissions—no vector DB required, no ETL [citation:14]. **Best for**: teams wanting zero-data-movement federated search across silos.
 
-- **[Fess](https://github.com/codelibs/fess)** [![GitHub stars](https://img.shields.io/github/stars/codelibs/fess?style=social&color=white)](https://github.com/codelibs/fess/stargazers)  
+- **[Fess](https://github.com/codelibs/fess)** [![GitHub_Stars](https://img.shields.io/github/stars/codelibs/fess?style=social&color=white)](https://github.com/codelibs/fess/stargazers)  
   **Open-source enterprise search server built on OpenSearch**—crawls web, file systems, databases, and cloud services (SharePoint, Office 365, Box, Jira, Slack) with full-text faceting and RBAC filtering [citation:14]. **Best for**: teams wanting a crawler-based enterprise search server with broad source coverage.
 
-- **[Omo](https://github.com/getomnico/omni)** [![GitHub stars](https://img.shields.io/github/stars/getomnico/omni?style=social&color=white)](https://github.com/getomnico/omni/stargazers)  
+- **[Omo](https://github.com/getomnico/omni)** [![GitHub_Stars](https://img.shields.io/github/stars/getomnico/omni?style=social&color=white)](https://github.com/getomnico/omni/stargazers)  
   **Open-source workplace search and chat built on Postgres** (ParadeDB + pgvector)—hybrid BM25 + vector retrieval with workplace app connectors [citation:2]. **Best for**: teams wanting a Postgres-native workplace search stack—accepting Postgres operational ownership.
 
-- **[Xyne](https://github.com/xynehq/xyne)** [![GitHub stars](https://img.shields.io/github/stars/xynehq/xyne?style=social&color=white)](https://github.com/xynehq/xyne/stargazers)  
+- **[Xyne](https://github.com/xynehq/xyne)** [![GitHub_Stars](https://img.shields.io/github/stars/xynehq/xyne?style=social&color=white)](https://github.com/xynehq/xyne/stargazers)  
   **AI-first open-source search and answer engine for work**—connects to internal tools, indexes data with relationship graphs, and provides permission-aware workplace answers [citation:2]. **Best for**: teams wanting permission-aware search with relationship graphs.
 
-- **[Datafari](https://github.com/francelabs/datafari)** [![GitHub stars](https://img.shields.io/github/stars/francelabs/datafari?style=social&color=white)](https://github.com/francelabs/datafari/stargazers)  
+- **[Datafari](https://github.com/francelabs/datafari)** [![GitHub_Stars](https://img.shields.io/github/stars/francelabs/datafari?style=social&color=white)](https://github.com/francelabs/datafari/stargazers)  
   **French open-source enterprise search solution**—combines Apache Solr, Apache ManifoldCF, and OCR extraction; optimized for GDPR compliance and sovereign European deployments [citation:7]. **Best for**: European organizations needing GDPR-compliant sovereign workplace search.
 
-- **[Turing CE (Viglet)](https://github.com/openviglet/turing-ce)** [![GitHub stars](https://img.shields.io/github/stars/openviglet/turing-ce?style=social&color=white)](https://github.com/openviglet/turing-ce/stargazers)  
+- **[Turing CE (Viglet)](https://github.com/openviglet/turing-ce)** [![GitHub_Stars](https://img.shields.io/github/stars/openviglet/turing-ce?style=social&color=white)](https://github.com/openviglet/turing-ce/stargazers)  
   **Apache-2.0 alternative to Algolia and Coveo**—faceted semantic search, hybrid BM25+vector ranking with Reciprocal Rank Fusion, RAG chat with citations, and MCP tools [citation:14]. **Connects**: Adobe AEM, WordPress, databases, and files [citation:14]. **Best for**: teams wanting a complete self-hosted search platform with AI answers—accepting that you run the search engine (Solr, Elasticsearch, or embedded Lucene).
 
-- **[OpenBeam](https://github.com/kuluruvineeth/openbeam)** [![GitHub stars](https://img.shields.io/github/stars/kuluruvineeth/openbeam?style=social&color=white)](https://github.com/kuluruvineeth/openbeam/stargazers)  
+- **[OpenBeam](https://github.com/kuluruvineeth/openbeam)** [![GitHub_Stars](https://img.shields.io/github/stars/kuluruvineeth/openbeam?style=social&color=white)](https://github.com/kuluruvineeth/openbeam/stargazers)  
   **Open-source enterprise AI search platform**—hybrid search, modular connectors, agents, and self-hosting for complete data sovereignty [citation:2][citation:14]. **Scale**: 87 connectors including Slack, Notion, GitHub, plus IoT (Samsara, AWS IoT) and industrial protocols (MQTT, OPC-UA) [citation:14]. **Best for**: teams wanting broad connector coverage with industrial/IoT support.
 
 ### 🧩 Additional Strong Open-Source Options
